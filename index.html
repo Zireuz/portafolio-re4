@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio · William Londoño</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/inventory.css">
+  <link rel="stylesheet" href="css/intro.css">
+
+  <!-- Three.js library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <div id="portfolio-root">
+    <div class="scanline"></div>
+
+    <!-- INTRO SCREEN -->
+    <div id="intro-screen">
+      <div class="intro-bg-noise"></div>
+
+      <div class="briefcase-3d-container" id="briefcase-3d-container">
+        <div class="briefcase-glow"></div>
+      </div>
+
+      <div class="found-text">— Objeto encontrado —</div>
+      <div class="item-name">Portfolio de William</div>
+      <div class="item-desc">
+        Maletín táctico de William Londoño.<br>
+        Desarrollador Full Stack · Colombia
+      </div>
+      <button class="confirm-btn" onclick="openInventory()">
+        Abrir maletín <span>[A]</span>
+      </button>
+    </div>
+
+    <!-- INVENTORY SCREEN -->
+    <div id="inventory-screen">
+      <div class="inv-header">
+        <div class="inv-tabs">
+          <div class="inv-tab active" data-tab="projects" onclick="setTab(this, 'projects')">
+            <div class="tab-dot"></div> Proyectos
+          </div>
+          <div class="inv-tab" data-tab="skills" onclick="setTab(this, 'skills')">
+            <div class="tab-dot"></div> Skills
+          </div>
+          <div class="inv-tab" data-tab="contact" onclick="setTab(this, 'contact')">
+            <div class="tab-dot"></div> Contacto
+          </div>
+        </div>
+        <div class="inv-stats">
+          <span>Espacio: <span class="inv-stat-val">7/80</span> slots</span>
+          <span>Proyectos: <span class="inv-stat-val">3</span></span>
+          <span>Ubicación: <span class="inv-stat-val">Roldanillo, Colombia</span></span>
+        </div>
+      </div>
+
+      <div class="inv-body">
+        <!-- GRID -->
+        <div class="grid-panel" id="grid-panel">
+          <div class="grid-container" id="grid-container">
+            <div class="cell-grid" id="cell-grid"></div>
+            <!-- Items placed by JS -->
+          </div>
+        </div>
+
+        <!-- DETAIL PANEL -->
+        <div class="detail-panel">
+          <div class="profile-bar">
+            <div class="profile-icon">W</div>
+            <div>
+              <div class="profile-name">William Londoño</div>
+              <div class="profile-role">Full Stack · Educador · Colombia</div>
+            </div>
+          </div>
+
+          <div class="detail-empty" id="detail-empty">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#4a3015" stroke-width="1.5" style="margin-bottom:12px">
+              <rect x="2" y="7" width="20" height="15" rx="2"/>
+              <path d="M16 3H8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2z"/>
+            </svg>
+            <p>Selecciona un ítem<br>para examinar</p>
+          </div>
+
+          <div class="detail-content" id="detail-content">
+            <div class="detail-preview" id="detail-preview"></div>
+            <div class="detail-info">
+              <div class="detail-name" id="detail-name"></div>
+              <div class="detail-type" id="detail-type"></div>
+              <div class="detail-desc" id="detail-desc"></div>
+              <div class="detail-tags" id="detail-tags"></div>
+            </div>
+            <div class="detail-actions" id="detail-actions"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="inv-footer">
+        <button class="close-inventory-btn" title="Cerrar inventario [ESC]">
+  ← ATRÁS
+</button>
+        <div class="footer-hint">
+          <span class="hint-key">HOVER</span> Examinar
+          <span class="hint-key">CLICK</span> Ver detalle
+        </div>
+        <div style="font-size:10px; color:#4a3015;">WILLIAM LONDOÑO · PORTFOLIO v2.0</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

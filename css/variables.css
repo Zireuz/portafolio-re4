@@ -1,0 +1,28 @@
+/* Variables RE4 Theme */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Oswald:wght@400;600&display=swap');
+
+:root {
+  --re-bg: #0a0a0a;
+  --re-brown: #3a2510;
+  --re-brown-light: #5a3a1a;
+  --re-gold: #c8a84b;
+  --re-gold-dim: #8a7030;
+  --re-red: #8b1a1a;
+  --re-green: #2d6b2d;
+  --re-text: #e8d5a0;
+  --re-text-dim: #a08040;
+  --re-grid: #2a1a08;
+  --re-cell: #1a1005;
+  --re-cell-border: #4a3015;
+  --font-mono: 'Share Tech Mono', monospace;
+  --font-display: 'Oswald', sans-serif;
+  --transition-normal: 0.15s;
+  --transition-smooth: 0.5s;
+  --transition-long: 0.8s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
